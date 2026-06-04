@@ -1,0 +1,14 @@
+# Android Studio generated — contains machine-local SDK path
+local.properties
+
+# Build outputs
+build/
+.gradle/
+
+# Host-app HMS config must NOT be committed to the SDK repo
+agconnect-services.json
+
+# Android Studio project files
+*.iml
+.idea/
+*.DS_Store
