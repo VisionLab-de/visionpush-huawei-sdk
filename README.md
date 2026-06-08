@@ -1,5 +1,7 @@
 # VisionPush Huawei (HMS) SDK
 
+> **Status: Beta** — a functional HMS Push Kit transport, but not yet covered by automated tests or a CI release. Usable today; treat as beta until both land. See the [SDK maturity matrix](../MATURITY.md).
+
 Push notifications for **Huawei devices without Google Play Services**, powered by
 [HMS Push Kit](https://developer.huawei.com/consumer/en/hms/huawei-pushkit/).
 
