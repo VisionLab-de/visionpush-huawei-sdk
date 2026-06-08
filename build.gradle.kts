@@ -128,7 +128,7 @@ publishing {
                 developers {
                     developer {
                         id.set("visionlab")
-                        name.set("VisionLab GmbH")
+                        name.set("VisionLab GmbH & Co. KG")
                         email.set("sdk@visionpush.de")
                     }
                 }

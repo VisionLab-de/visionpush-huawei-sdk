@@ -182,4 +182,4 @@ display are the exact same code as FCM.
 
 ## License
 
-MIT © VisionLab GmbH
+MIT © VisionLab
