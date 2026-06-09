@@ -13,7 +13,9 @@
 #
 set -euo pipefail
 
-VERSION="${VERSION:-1.0.0-beta.1}"   # 0 automated tests yet → ship as pre-release
+VERSION="${VERSION:-1.0.0}"   # owner-chosen STABLE. NB: 0 automated tests — 1.0.0 attests
+                              # a stability the test suite doesn't back. Pre-release:
+                              #   VERSION=1.0.0-beta.1 ./publish.sh
 REPO="VisionLab-de/visionpush-huawei-sdk"
 PREFIX="sdks/huawei"
 URL="https://github.com/$REPO.git"
